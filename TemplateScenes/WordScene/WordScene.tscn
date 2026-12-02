@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=4 uid="uid://divch3hk5xww0"]
+[gd_scene format=4 uid="uid://divch3hk5xww0"]
 
 [ext_resource type="Script" uid="uid://gg8k8quudorw" path="res://TemplateScenes/WordScene/WordSceneScript.gd" id="1_1ej8d"]
 [ext_resource type="Theme" uid="uid://cu47n5kjyr28" path="res://TemplateScenes/Themes/NewText.tres" id="2_g426t"]
@@ -28,7 +28,7 @@ tags = {
 "encoder": "Lavf60.16.100 (libsndfile-1.0.31)"
 }
 
-[node name="WordScene" type="CanvasLayer"]
+[node name="WordScene" type="CanvasLayer" unique_id=1206065859]
 script = ExtResource("1_1ej8d")
 background = ExtResource("2_mx3iq")
 EnglishButtonText = "Bear"
@@ -37,7 +37,7 @@ englishReading = SubResource("AudioStreamWAV_b1owf")
 creeReading = SubResource("AudioStreamWAV_7b4nj")
 Reading = SubResource("AudioStreamWAV_g426t")
 
-[node name="Background" type="TextureRect" parent="."]
+[node name="Background" type="TextureRect" parent="." unique_id=1197818353]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -47,7 +47,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 expand_mode = 1
 
-[node name="PanelContainer" type="PanelContainer" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=489831482]
 anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 50.0
@@ -55,30 +55,30 @@ grow_horizontal = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.34
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1859153292]
 layout_mode = 2
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer" unique_id=1661307677]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "Press the buttons to hear the words!"
 horizontal_alignment = 1
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1829887039]
 position = Vector2(960, 540)
 
-[node name="NarrationAudio" type="AudioStreamPlayer" parent="."]
+[node name="NarrationAudio" type="AudioStreamPlayer" parent="." unique_id=1136127412]
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1435735866]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Narration" type="RichTextLabel" parent="VBoxContainer"]
+[node name="Narration" type="RichTextLabel" parent="VBoxContainer" unique_id=1783811984]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -89,15 +89,15 @@ text = "English in Cree is Cree"
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=408872105]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="EnglishVBox" type="VBoxContainer" parent="VBoxContainer/HBoxContainer"]
+[node name="EnglishVBox" type="VBoxContainer" parent="VBoxContainer/HBoxContainer" unique_id=1751278609]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="EnglishLabel" type="RichTextLabel" parent="VBoxContainer/HBoxContainer/EnglishVBox"]
+[node name="EnglishLabel" type="RichTextLabel" parent="VBoxContainer/HBoxContainer/EnglishVBox" unique_id=785573878]
 visible = false
 layout_mode = 2
 size_flags_vertical = 3
@@ -109,7 +109,7 @@ text = "English"
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="EnglishMargin" type="MarginContainer" parent="VBoxContainer/HBoxContainer/EnglishVBox"]
+[node name="EnglishMargin" type="MarginContainer" parent="VBoxContainer/HBoxContainer/EnglishVBox" unique_id=1691001717]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -118,19 +118,19 @@ theme_override_constants/margin_top = 50
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 50
 
-[node name="EnglishWord" type="Button" parent="VBoxContainer/HBoxContainer/EnglishVBox/EnglishMargin"]
+[node name="EnglishWord" type="Button" parent="VBoxContainer/HBoxContainer/EnglishVBox/EnglishMargin" unique_id=108775064]
 layout_mode = 2
 theme = ExtResource("3_hl41y")
 theme_override_font_sizes/font_size = 80
 text = "English Word"
 
-[node name="EnglishReading" type="AudioStreamPlayer" parent="VBoxContainer/HBoxContainer/EnglishVBox/EnglishMargin/EnglishWord"]
+[node name="EnglishReading" type="AudioStreamPlayer" parent="VBoxContainer/HBoxContainer/EnglishVBox/EnglishMargin/EnglishWord" unique_id=735743048]
 
-[node name="CreeVBox" type="VBoxContainer" parent="VBoxContainer/HBoxContainer"]
+[node name="CreeVBox" type="VBoxContainer" parent="VBoxContainer/HBoxContainer" unique_id=2114150457]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="CreeLabel" type="RichTextLabel" parent="VBoxContainer/HBoxContainer/CreeVBox"]
+[node name="CreeLabel" type="RichTextLabel" parent="VBoxContainer/HBoxContainer/CreeVBox" unique_id=1776310996]
 visible = false
 layout_mode = 2
 size_flags_vertical = 3
@@ -142,7 +142,7 @@ text = "Cree"
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="CreeMargin" type="MarginContainer" parent="VBoxContainer/HBoxContainer/CreeVBox"]
+[node name="CreeMargin" type="MarginContainer" parent="VBoxContainer/HBoxContainer/CreeVBox" unique_id=764306011]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -151,13 +151,13 @@ theme_override_constants/margin_top = 50
 theme_override_constants/margin_right = 100
 theme_override_constants/margin_bottom = 50
 
-[node name="CreeWord" type="Button" parent="VBoxContainer/HBoxContainer/CreeVBox/CreeMargin"]
+[node name="CreeWord" type="Button" parent="VBoxContainer/HBoxContainer/CreeVBox/CreeMargin" unique_id=1115294499]
 layout_mode = 2
 theme = ExtResource("3_hl41y")
 theme_override_font_sizes/font_size = 80
 text = "Cree Word"
 
-[node name="CreeReading" type="AudioStreamPlayer" parent="VBoxContainer/HBoxContainer/CreeVBox/CreeMargin/CreeWord"]
+[node name="CreeReading" type="AudioStreamPlayer" parent="VBoxContainer/HBoxContainer/CreeVBox/CreeMargin/CreeWord" unique_id=1749455594]
 
 [connection signal="ready" from="." to="." method="_on_ready"]
 [connection signal="pressed" from="VBoxContainer/HBoxContainer/EnglishVBox/EnglishMargin/EnglishWord" to="." method="_on_english_word_pressed"]
