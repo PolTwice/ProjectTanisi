@@ -31,7 +31,7 @@ func getLessons(lessonDict: Dictionary):
 	if lessonDict["scenes"] != null:
 		return lessonDict["scenes"]
 	else:
-		return {null:null}
+		return null
 
 func makeLessonScene(lessonDict: Dictionary, sceneIndex: int):
 	var lessonCount = lessonDict["scenes"].size()
@@ -49,6 +49,7 @@ func makeLessonScene(lessonDict: Dictionary, sceneIndex: int):
 	text = text.replace(targetWord, "[color=#FFD000]"+targetWord+"[/color]")
 	contents.text = text
 
+	
 	print("Scene Number: ", sceneNumber)
 	print("Target Word: ", targetWord)
 	print("Text: ", text)

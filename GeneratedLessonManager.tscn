@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://dmyj1yl1b2lti"]
+
+[ext_resource type="Script" uid="uid://b1x15ba1sn7mu" path="res://GeneratedLessonManager.gd" id="1_ys2w2"]
+[ext_resource type="Theme" uid="uid://byi38q23oj3ta" path="res://TemplateScenes/Themes/ButtonTheme.tres" id="2_oeics"]
+[ext_resource type="Theme" uid="uid://cu47n5kjyr28" path="res://TemplateScenes/Themes/NewText.tres" id="3_vht0t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btpd4"]
+bg_color = Color(0.59948766, 0.5202961, 0.40783226, 1)
+border_width_left = 15
+border_width_top = 15
+border_width_right = 15
+border_width_bottom = 15
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 75
+corner_radius_top_right = 75
+corner_radius_bottom_right = 75
+corner_radius_bottom_left = 75
+
+[sub_resource type="Theme" id="Theme_kfm1p"]
+Panel/styles/panel = SubResource("StyleBoxFlat_btpd4")
+
+[node name="Control" type="Control" unique_id=543706600]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ys2w2")
+
+[node name="ButtonsCanvas" type="CanvasLayer" parent="." unique_id=1558568950]
+layer = 5
+
+[node name="ButtonContainer" type="HBoxContainer" parent="ButtonsCanvas" unique_id=893066906]
+anchors_preset = -1
+anchor_top = 0.4
+anchor_right = 1.0
+anchor_bottom = 0.6
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BackMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer" unique_id=1448559877]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 50
+
+[node name="BackButton" type="Button" parent="ButtonsCanvas/ButtonContainer/BackMargin" unique_id=459709390]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_oeics")
+theme_override_font_sizes/font_size = 100
+disabled = true
+text = "<"
+
+[node name="MiddleMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer" unique_id=641360152]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 6.38
+mouse_filter = 2
+
+[node name="NextMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer" unique_id=884515462]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 50
+
+[node name="NextButton" type="Button" parent="ButtonsCanvas/ButtonContainer/NextMargin" unique_id=188927323]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_oeics")
+theme_override_font_sizes/font_size = 100
+text = ">"
+
+[node name="ContentsCanvas" type="CanvasLayer" parent="." unique_id=1325371670]
+
+[node name="LessonComplete" type="CanvasLayer" parent="." unique_id=1099519006]
+visible = false
+
+[node name="Panel" type="Panel" parent="LessonComplete" unique_id=1404157761]
+anchors_preset = -1
+anchor_left = 0.15
+anchor_top = 0.15
+anchor_right = 0.85
+anchor_bottom = 0.85
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_kfm1p")
+
+[node name="Panel Margin" type="MarginContainer" parent="LessonComplete/Panel" unique_id=12725037]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="ContentsVBox" type="VBoxContainer" parent="LessonComplete/Panel/Panel Margin" unique_id=256401175]
+layout_mode = 2
+alignment = 1
+
+[node name="CongratText" type="RichTextLabel" parent="LessonComplete/Panel/Panel Margin/ContentsVBox" unique_id=2091966978]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("3_vht0t")
+text = "Congrats on completing the lesson!"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="ButtonHbox" type="HBoxContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox" unique_id=1009029208]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ReplayMargin" type="MarginContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox" unique_id=522489419]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 70
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 70
+
+[node name="Replay" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/ReplayMargin" unique_id=1228946519]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_oeics")
+theme_override_font_sizes/font_size = 50
+text = "Play Again"
+
+[node name="GoBackMargin" type="MarginContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox" unique_id=1901759018]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 70
+theme_override_constants/margin_bottom = 70
+
+[node name="GoBack" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/GoBackMargin" unique_id=1378721353]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_oeics")
+theme_override_font_sizes/font_size = 50
+text = "Back To
+Lesson Select"

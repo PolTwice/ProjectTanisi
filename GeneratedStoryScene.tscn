@@ -46,9 +46,6 @@ grow_vertical = 2
 size_flags_horizontal = 3
 expand_mode = 1
 
-[node name="AnimatedSprite" type="AnimatedSprite2D" parent="." unique_id=1533754304]
-position = Vector2(960, 540)
-
 [node name="TextPanel" type="PanelContainer" parent="." unique_id=1748950271]
 layout_mode = 1
 anchors_preset = -1
