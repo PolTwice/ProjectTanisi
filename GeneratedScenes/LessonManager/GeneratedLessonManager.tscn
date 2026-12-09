@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dmyj1yl1b2lti"]
 
-[ext_resource type="Script" uid="uid://b1x15ba1sn7mu" path="res://GeneratedScenes/LessonManager/GeneratedLessonManager.gd" id="1_ys2w2"]
-[ext_resource type="Theme" uid="uid://byi38q23oj3ta" path="res://TemplateScenes/Themes/ButtonTheme.tres" id="2_oeics"]
-[ext_resource type="Theme" uid="uid://cu47n5kjyr28" path="res://TemplateScenes/Themes/NewText.tres" id="3_vht0t"]
+[ext_resource type="Script" uid="uid://b1x15ba1sn7mu" path="res://GeneratedScenes/LessonManager/GeneratedLessonManager.gd" id="1_2nqol"]
+[ext_resource type="Theme" uid="uid://byi38q23oj3ta" path="res://TemplateScenes/Themes/ButtonTheme.tres" id="2_cpiyc"]
+[ext_resource type="Theme" uid="uid://cu47n5kjyr28" path="res://TemplateScenes/Themes/NewText.tres" id="3_s510j"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btpd4"]
 bg_color = Color(0.59948766, 0.5202961, 0.40783226, 1)
@@ -26,7 +26,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_ys2w2")
+script = ExtResource("1_2nqol")
+jsonFile = "res://LakesidePicnic.json"
 
 [node name="ButtonsCanvas" type="CanvasLayer" parent="." unique_id=1558568950]
 layer = 5
@@ -48,7 +49,7 @@ theme_override_constants/margin_left = 50
 [node name="BackButton" type="Button" parent="ButtonsCanvas/ButtonContainer/BackMargin" unique_id=459709390]
 layout_mode = 2
 size_flags_horizontal = 3
-theme = ExtResource("2_oeics")
+theme = ExtResource("2_cpiyc")
 theme_override_font_sizes/font_size = 100
 disabled = true
 text = "<"
@@ -67,7 +68,7 @@ theme_override_constants/margin_right = 50
 [node name="NextButton" type="Button" parent="ButtonsCanvas/ButtonContainer/NextMargin" unique_id=188927323]
 layout_mode = 2
 size_flags_horizontal = 3
-theme = ExtResource("2_oeics")
+theme = ExtResource("2_cpiyc")
 theme_override_font_sizes/font_size = 100
 text = ">"
 
@@ -105,7 +106,7 @@ alignment = 1
 [node name="CongratText" type="RichTextLabel" parent="LessonComplete/Panel/Panel Margin/ContentsVBox" unique_id=2091966978]
 layout_mode = 2
 size_flags_vertical = 3
-theme = ExtResource("3_vht0t")
+theme = ExtResource("3_s510j")
 text = "Congrats on completing the lesson!"
 horizontal_alignment = 1
 vertical_alignment = 2
@@ -125,7 +126,7 @@ theme_override_constants/margin_bottom = 70
 [node name="Replay" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/ReplayMargin" unique_id=1228946519]
 layout_mode = 2
 size_flags_horizontal = 3
-theme = ExtResource("2_oeics")
+theme = ExtResource("2_cpiyc")
 theme_override_font_sizes/font_size = 50
 text = "Play Again"
 
@@ -140,7 +141,10 @@ theme_override_constants/margin_bottom = 70
 [node name="GoBack" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/GoBackMargin" unique_id=1378721353]
 layout_mode = 2
 size_flags_horizontal = 3
-theme = ExtResource("2_oeics")
+theme = ExtResource("2_cpiyc")
 theme_override_font_sizes/font_size = 50
 text = "Back To
 Lesson Select"
+
+[connection signal="pressed" from="ButtonsCanvas/ButtonContainer/BackMargin/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="ButtonsCanvas/ButtonContainer/NextMargin/NextButton" to="." method="_on_next_button_pressed"]

@@ -52,7 +52,7 @@ func _on_ready() -> void:
 	
 #Display some error
 func showError() -> void:
-	self.visible = false
+	#self.visible = false
 	pass
 
 func _on_button_pressed() -> void:

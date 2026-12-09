@@ -37,6 +37,7 @@ func createFloatingWord(word: String, isLeft: bool) -> void:
 	word_instance.text = word
 	
 	var screen_size = get_viewport().get_visible_rect().size
+	
 	var random_x
 	if isLeft:
 		random_x = randf_range(0, (screen_size.x/2.0) - 200.0)

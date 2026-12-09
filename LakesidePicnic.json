@@ -1,0 +1,33 @@
+{
+  "title": "Lakeside Picnic",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "EnglishWord": "Bread",
+      "CreeWord": "Cree Bread",
+      "text": "Little Bear sits by the lake with Mama Moose and Friend Beaver. Little Bear smells warm Bread on a small plate. They smile and feel happy.",
+      "art_prompt": "A young black bear cub sniffing a small plate with a warm treat while a gentle moose watches and a busy beaver sits nearby beside a calm forest lake, pine trees and soft grass around them, morning light, whimsical children's book watercolor illustration, soft lighting, friendly and warm."
+    },
+    {
+      "scene_number": 2,
+      "EnglishWord": "Milk",
+      "CreeWord": "Cree Milk",
+      "text": "Little Bear and Friend Beaver watch quietly. Mama Moose pours fresh Milk into a small cup. They sip slowly and smile.",
+      "art_prompt": "A gentle moose carefully pouring a white liquid into a tiny cup as a curious bear cub and a cheerful beaver watch at the edge of a lakeside clearing, soft clouds and tall pines in the background, gentle expressions, whimsical children's book watercolor illustration, soft lighting, friendly and warm."
+    },
+    {
+      "scene_number": 3,
+      "EnglishWord": "Toast",
+      "CreeWord": "Cree Toast",
+      "text": "Friend Beaver carefully holds a warm golden slice. Little Bear takes a small bite of Toast. Mama Moose claps softly and looks proud.",
+      "art_prompt": "A busy beaver holding a warm golden slice over a small camp stove while a happy bear cub takes a tiny bite and a proud moose watches nearby, cozy forest clearing with a calm lake view, soft smiles, whimsical children's book watercolor illustration, soft lighting, friendly and warm."
+    },
+    {
+      "scene_number": 4,
+      "EnglishWord": "Table",
+      "CreeWord": "Cree Table",
+      "text": "They sit together around a low log Table to eat. Little Bear shares a piece slowly with Friend Beaver. The sun sets over the pine trees.",
+      "art_prompt": "A young black bear cub, a gentle moose, and a busy beaver sitting around a low log used as a place to eat beside a quiet lake, sharing food and smiling as the sun sets, warm colors in the sky, whimsical children's book watercolor illustration, soft lighting, friendly and warm."
+    }
+  ]
+}
