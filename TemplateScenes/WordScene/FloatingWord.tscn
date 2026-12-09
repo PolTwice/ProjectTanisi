@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cywbfw6jbkf5k"]
+
+[ext_resource type="Theme" uid="uid://byi38q23oj3ta" path="res://TemplateScenes/Themes/ButtonTheme.tres" id="1_ypc4l"]
+[ext_resource type="Script" uid="uid://xb4hjocbrt44" path="res://TemplateScenes/WordScene/floating_word.gd" id="2_72p23"]
+
+[node name="FloatingWord" type="Label" unique_id=1495725636]
+offset_left = 1.0
+offset_right = 653.0
+offset_bottom = 161.0
+theme = ExtResource("1_ypc4l")
+theme_override_font_sizes/font_size = 100
+text = "PLACEHOLDER"
+script = ExtResource("2_72p23")
