@@ -1,10 +1,10 @@
-[gd_scene load_steps=6 format=3 uid="uid://cfm8ssfd0vkfp"]
+[gd_scene format=3 uid="uid://cfm8ssfd0vkfp"]
 
 [ext_resource type="Script" uid="uid://dorgig40hvp8e" path="res://TemplateScenes/LessonManager/LessonManagerScript.gd" id="1_3dfst"]
 [ext_resource type="Theme" uid="uid://byi38q23oj3ta" path="res://TemplateScenes/Themes/ButtonTheme.tres" id="1_nsup3"]
 [ext_resource type="Theme" uid="uid://cu47n5kjyr28" path="res://TemplateScenes/Themes/NewText.tres" id="3_wlhbt"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btpd4"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uu3i7"]
 bg_color = Color(0.59948766, 0.5202961, 0.40783226, 1)
 border_width_left = 15
 border_width_top = 15
@@ -17,9 +17,9 @@ corner_radius_bottom_right = 75
 corner_radius_bottom_left = 75
 
 [sub_resource type="Theme" id="Theme_lv8wn"]
-Panel/styles/panel = SubResource("StyleBoxFlat_btpd4")
+Panel/styles/panel = SubResource("StyleBoxFlat_uu3i7")
 
-[node name="LessonManager" type="Control"]
+[node name="LessonManager" type="Control" unique_id=1165984814]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -29,10 +29,10 @@ grow_vertical = 2
 script = ExtResource("1_3dfst")
 lessonArray = Array[PackedScene]([null, null, null, null])
 
-[node name="ButtonsCanvas" type="CanvasLayer" parent="."]
+[node name="ButtonsCanvas" type="CanvasLayer" parent="." unique_id=1791219206]
 layer = 5
 
-[node name="ButtonContainer" type="HBoxContainer" parent="ButtonsCanvas"]
+[node name="ButtonContainer" type="HBoxContainer" parent="ButtonsCanvas" unique_id=595411652]
 anchors_preset = -1
 anchor_top = 0.4
 anchor_right = 1.0
@@ -41,12 +41,12 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="BackMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer"]
+[node name="BackMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer" unique_id=2142905878]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/margin_left = 50
 
-[node name="BackButton" type="Button" parent="ButtonsCanvas/ButtonContainer/BackMargin"]
+[node name="BackButton" type="Button" parent="ButtonsCanvas/ButtonContainer/BackMargin" unique_id=1569456030]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_nsup3")
@@ -54,30 +54,30 @@ theme_override_font_sizes/font_size = 100
 disabled = true
 text = "<"
 
-[node name="MiddleMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer"]
+[node name="MiddleMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer" unique_id=65188309]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 6.38
 mouse_filter = 2
 
-[node name="NextMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer"]
+[node name="NextMargin" type="MarginContainer" parent="ButtonsCanvas/ButtonContainer" unique_id=517555083]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/margin_right = 50
 
-[node name="NextButton" type="Button" parent="ButtonsCanvas/ButtonContainer/NextMargin"]
+[node name="NextButton" type="Button" parent="ButtonsCanvas/ButtonContainer/NextMargin" unique_id=345611759]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_nsup3")
 theme_override_font_sizes/font_size = 100
 text = ">"
 
-[node name="ContentsCanvas" type="CanvasLayer" parent="."]
+[node name="ContentsCanvas" type="CanvasLayer" parent="." unique_id=1058284932]
 
-[node name="LessonComplete" type="CanvasLayer" parent="."]
+[node name="LessonComplete" type="CanvasLayer" parent="." unique_id=1859504962]
 visible = false
 
-[node name="Panel" type="Panel" parent="LessonComplete"]
+[node name="Panel" type="Panel" parent="LessonComplete" unique_id=1645658843]
 anchors_preset = -1
 anchor_left = 0.15
 anchor_top = 0.15
@@ -87,7 +87,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_lv8wn")
 
-[node name="Panel Margin" type="MarginContainer" parent="LessonComplete/Panel"]
+[node name="Panel Margin" type="MarginContainer" parent="LessonComplete/Panel" unique_id=664230291]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -99,11 +99,11 @@ theme_override_constants/margin_top = 50
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 50
 
-[node name="ContentsVBox" type="VBoxContainer" parent="LessonComplete/Panel/Panel Margin"]
+[node name="ContentsVBox" type="VBoxContainer" parent="LessonComplete/Panel/Panel Margin" unique_id=1455400629]
 layout_mode = 2
 alignment = 1
 
-[node name="CongratText" type="RichTextLabel" parent="LessonComplete/Panel/Panel Margin/ContentsVBox"]
+[node name="CongratText" type="RichTextLabel" parent="LessonComplete/Panel/Panel Margin/ContentsVBox" unique_id=474977331]
 layout_mode = 2
 size_flags_vertical = 3
 theme = ExtResource("3_wlhbt")
@@ -111,11 +111,11 @@ text = "Congrats on completing the lesson!"
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="ButtonHbox" type="HBoxContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox"]
+[node name="ButtonHbox" type="HBoxContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox" unique_id=495790358]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="ReplayMargin" type="MarginContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox"]
+[node name="ReplayMargin" type="MarginContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox" unique_id=237551875]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/margin_left = 70
@@ -123,14 +123,14 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 70
 
-[node name="Replay" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/ReplayMargin"]
+[node name="Replay" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/ReplayMargin" unique_id=1538870459]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_nsup3")
 theme_override_font_sizes/font_size = 50
 text = "Play Again"
 
-[node name="GoBackMargin" type="MarginContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox"]
+[node name="GoBackMargin" type="MarginContainer" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox" unique_id=1496644418]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/margin_left = 10
@@ -138,7 +138,7 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 70
 theme_override_constants/margin_bottom = 70
 
-[node name="GoBack" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/GoBackMargin"]
+[node name="GoBack" type="Button" parent="LessonComplete/Panel/Panel Margin/ContentsVBox/ButtonHbox/GoBackMargin" unique_id=2121088524]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_nsup3")

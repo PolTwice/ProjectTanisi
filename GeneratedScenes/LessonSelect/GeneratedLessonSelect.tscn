@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dl8esdgsaf2kx"]
 
-[ext_resource type="Script" uid="uid://bm2fnyi5l5u37" path="res://generated_lesson_select.gd" id="1_eq81l"]
+[ext_resource type="Script" uid="uid://bm2fnyi5l5u37" path="res://GeneratedScenes/LessonSelect/generated_lesson_select.gd" id="1_ucep0"]
 
 [node name="Control" type="Control" unique_id=1348261241]
 layout_mode = 3
@@ -9,7 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_eq81l")
+script = ExtResource("1_ucep0")
 metadata/_edit_vertical_guides_ = [960.0]
 
 [node name="List Margin" type="MarginContainer" parent="." unique_id=1975551094]

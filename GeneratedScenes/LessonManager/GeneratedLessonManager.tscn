@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dmyj1yl1b2lti"]
 
-[ext_resource type="Script" uid="uid://b1x15ba1sn7mu" path="res://GeneratedLessonManager.gd" id="1_ys2w2"]
+[ext_resource type="Script" uid="uid://b1x15ba1sn7mu" path="res://GeneratedScenes/LessonManager/GeneratedLessonManager.gd" id="1_ys2w2"]
 [ext_resource type="Theme" uid="uid://byi38q23oj3ta" path="res://TemplateScenes/Themes/ButtonTheme.tres" id="2_oeics"]
 [ext_resource type="Theme" uid="uid://cu47n5kjyr28" path="res://TemplateScenes/Themes/NewText.tres" id="3_vht0t"]
 
